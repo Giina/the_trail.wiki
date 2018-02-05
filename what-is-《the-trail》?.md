@@ -1,0 +1,1 @@
+he Trail is a mobile game developed and published by 22cans and Kongregate.  

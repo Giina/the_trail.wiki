@@ -1,1 +1,1 @@
-Welcome to the the_trail wiki!
+[the trail wikia](http://the-trail.wikia.com/wiki/TRAIL_Map)
